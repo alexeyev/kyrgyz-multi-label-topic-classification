@@ -1,6 +1,9 @@
 # Benchmarking Multilabel Topic Classification in the Kyrgyz Language
 
-The version of the dataset presented at the conference is tagged accordingly: [aist-2023-version](https://github.com/alexeyev/kyrgyz-multi-label-topic-classification/releases/tag/aist-2023-version).
+NB! The version of the dataset presented at the conference is tagged accordingly: [aist-2023-version](https://github.com/alexeyev/kyrgyz-multi-label-topic-classification/releases/tag/aist-2023-version).
+
+Changes since then:
+* [Dec 12, 2026](https://github.com/alexeyev/kyrgyz-multi-label-topic-classification/pull/3): Dropping empty rows, boilerplate duplicate announcements, stray whitespace and injected Тектеш related-news blocks; replacing the inconsistent pre-tokenized column with a documented, deterministic tokenizer, leaving 1,450 articles (964 train / 486 test) with unchanged text, labels and IDs
 
 Multi-label [24.kg](https://24.kg/kyrgyzcha/) Kyrgyz news articles classification into 20 topics: data &amp; baselines.
 
